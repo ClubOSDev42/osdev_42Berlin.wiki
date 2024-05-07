@@ -2,7 +2,11 @@
 * [OSDev Wiki](https://wiki.osdev.org)
 * [Writing an OS in Rust](https://os.phil-opp.com/)
 * [Liminie Bare Bones small kernel](https://wiki.osdev.org/Limine_Bare_Bones)
+
 ## Rust
+* [Rust for C/C++ devs](https://github.com/nrc/r4cppp)
+* [Rust Lang Boook](https://doc.rust-lang.org/book/title-page.html)
+* [Rust Lang Book Videos](https://www.youtube.com/playlist?list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8)
 
 ## Arduino/ARM
 * [Writing a “bare metal” operating system for Raspberry Pi 4](https://www.rpi4os.com/)
