@@ -2,6 +2,7 @@
 * [OSDev Wiki](https://wiki.osdev.org)
 * [Writing an OS in Rust](https://os.phil-opp.com/)
 * [Liminie Bare Bones small kernel](https://wiki.osdev.org/Limine_Bare_Bones)
+* [bootimage - Creates a bootable disk image from a Rust OS kernel](https://github.com/rust-osdev/bootimage)
 
 ## Rust
 * [Rust for C/C++ devs](https://github.com/nrc/r4cppp)
