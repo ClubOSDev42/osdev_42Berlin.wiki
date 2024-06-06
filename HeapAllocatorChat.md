@@ -1,5 +1,3 @@
-Sure, here is the content formatted for a GitHub Wiki page:
-
 ---
 
 ## Heap Allocator in an OS Kernel
