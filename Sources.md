@@ -13,3 +13,6 @@
 ## Bare metal
 * [Writing a “bare metal” operating system for Raspberry Pi 4](https://www.rpi4os.com/)
 * [Bare metal programming video series](https://www.youtube.com/watch?v=06ICtJjPKlA&list=PLP29wDx6QmW7HaCrRydOnxcy8QmW0SNdQ&index=2&t=0s)
+
+## Memory allocation
+* [rulloc - allocator in Rust for x86](https://github.com/antoniosarosi/rulloc/tree/master/src)
