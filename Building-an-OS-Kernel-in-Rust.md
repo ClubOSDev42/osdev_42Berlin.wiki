@@ -1,4 +1,6 @@
 ```
+# Building an OS Kernel in Rust
+
 Building an OS kernel in Rust offers several compelling advantages despite the limitations regarding the use of Rust's garbage collector in kernel space. Here's a detailed argument for why it's beneficial:
 
 ## 1. Memory Safety Without Garbage Collection
