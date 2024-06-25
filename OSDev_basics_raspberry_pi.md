@@ -22,7 +22,7 @@ The AArch64 architecture is used by the ARM processors in Raspberry Pi 3 and 4. 
 
 ## Linker Scripts for GNU linker (ld)
 
-[[Linker scripts|linker_scripts] are used to control the memory layout of the final executable. The `ENTRY` directive specifies the entry point of the program. The `PHDRS` block defines a program header, which is a part of the final executable file that describes how it should be loaded into memory. The `SECTIONS` block describes how different sections of the input files should be arranged in the output file.
+[[Linker scripts|linker_scripts]] are used to control the memory layout of the final executable. The `ENTRY` directive specifies the entry point of the program. The `PHDRS` block defines a program header, which is a part of the final executable file that describes how it should be loaded into memory. The `SECTIONS` block describes how different sections of the input files should be arranged in the output file.
 
 In summary, these concepts are fundamental to understanding and developing an operating system for the Raspberry Pi. They provide the basis for interfacing with the hardware, structuring the code, and controlling the execution of the program.
 
