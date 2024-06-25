@@ -8,7 +8,7 @@ This article covers some fundamental concepts related to developing an operating
 
 ## Board Support Packages (BSPs)
 
-A [[Board Support Package (BSP)|Board_Support_Packages_%28BSPs%29.md]] is a crucial component in embedded systems development. It contains software that allows the operating system to interface with the hardware of a specific board. This includes drivers for devices that are featured on the respective board, such as GPIO (General Purpose Input/Output) pins, UART (Universal Asynchronous Receiver/Transmitter), SPI (Serial Peripheral Interface), I2C (Inter-Integrated Circuit), and more.
+A [[Board Support Package (BSP)|Board_Support_Packages_(BSPs).md]] is a crucial component in embedded systems development. It contains software that allows the operating system to interface with the hardware of a specific board. This includes drivers for devices that are featured on the respective board, such as GPIO (General Purpose Input/Output) pins, UART (Universal Asynchronous Receiver/Transmitter), SPI (Serial Peripheral Interface), I2C (Inter-Integrated Circuit), and more.
 
 In the context of a Raspberry Pi, the BSP would include the necessary drivers to interact with the board's specific set of hardware, such as its specific ARM processor, its memory layout, its USB ports, its network interface, etc.
 
